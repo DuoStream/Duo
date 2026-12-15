@@ -12,9 +12,10 @@ If you've ever operated a GeForce Experience GameStream or Sunshine host, you'll
 
 ## Base features
 * One free Duo instance (in addition to the host's physical session, capped at 30Hz)
-* Automatic display adjustments based on the Moonlight client's settings (on Windows 11 23H2 or newer)
+* Automatic display adjustments based on the Moonlight client's settings
 * Built-in support for user-configurable super-sampling
 * Built-in support for multiple Steam instances
+* Built-in support for microphone passthrough (requires a compatible Moonlight client like [moonlight-mic](https://github.com/DuoStream/moonlight-mic))
 
 ## Supporter benefits
 The following benefits can be unlocked by logging in with a Patreon account that has contributed a total of $10 or more to [my campaign](https://patreon.com/blackseraph) over its lifetime or a Ko-Fi account with enabled [Duo Supporter Benefits](https://ko-fi.com/s/41d9781cb3):
@@ -23,7 +24,7 @@ The following benefits can be unlocked by logging in with a Patreon account that
 * Unlocks HDR support (on Windows 11 23H2 or newer)
 * Unlocks Sandbox support (**temporarily unavailable**)
 
-## Download Duo (Latest: v1.6.0)
+## Download Duo (Latest: v1.6.1)
 * [From GitHub](https://github.com/DuoStream/Duo/releases/latest)
 * [From Patreon](https://www.patreon.com/posts/duo-1-pc-users-89568993)
 
