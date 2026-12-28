@@ -1,37 +1,87 @@
-## Introduction
-Welcome to **Duo** - your one-stop solution for easy, headless, Windows-based game streaming & multi-seating.
+<p align="center">
+  <img src="Files/Readme/Images/duo-hero.svg" width="800" alt="Duo: one Windows PC, several desktops, everyone plays at the same time">
+</p>
 
-## What does it do?
-If you've ever operated a GeForce Experience GameStream or Sunshine host, you'll be painfully aware of what this entails:
-* You can't use your computer while you're streaming from it.
-* Your computer must always be connected to a monitor, HDMI dongle, or an indirect display driver for the stream to function.
-* Streaming to different clients at varying resolutions, refresh rates, or color spaces requires several helper tools to enable, disable, or alter monitor configurations.
-* Only one person can stream from a given computer at a given time.
+# Windows multiseat game streaming for Moonlight
 
-**Duo** does away with all of these issues by giving each user their own independent Desktop, essentially allowing multiple people to play games on a single computer at the same time without getting in each other's way.
+**Gaming hardware keeps getting more expensive. Share it.** Duo turns one Windows PC into several independent gaming desktops and streams each one to its own [Moonlight](https://moonlight-stream.org/) client.
 
-## Base features
-* One free Duo instance (in addition to the host's physical session, capped at 30Hz)
-* Automatic display adjustments based on the Moonlight client's settings
-* Built-in support for user-configurable super-sampling
-* Built-in support for multiple Steam instances
-* Built-in support for microphone passthrough (requires a compatible Moonlight client like [moonlight-mic](https://github.com/DuoStream/moonlight-mic))
+<p align="center">
+  <img src="Files/Readme/Images/duo-multiseat-streaming.svg" width="720" alt="One Windows PC runs your own desktop plus two Duo instances. Your desktop stays on your monitor, while Moonlight streams one instance to a handheld and the other to a living-room TV.">
+</p>
 
-## Supporter benefits
-The following benefits can be unlocked by logging in with a Patreon account that has contributed a total of $10 or more to [my campaign](https://patreon.com/blackseraph) over its lifetime or a Ko-Fi account with enabled [Duo Supporter Benefits](https://ko-fi.com/s/41d9781cb3):
-* Allows you to run as many Duo instances as your hardware can handle (in addition to the host's physical session)
-* Unlocks refresh rates up to 500Hz (limited only by what your hardware encoder can handle)
-* Unlocks HDR support (on Windows 11 23H2 or newer)
-* Unlocks Sandbox support (**temporarily unavailable**)
+## One gaming PC for the whole household
 
-## Download Duo (Latest: v1.6.1)
-* [From GitHub](https://github.com/DuoStream/Duo/releases/latest)
-* [From Patreon](https://www.patreon.com/posts/duo-1-pc-users-89568993)
+Graphics cards, memory and storage have all gone up in price. Instead of buying a gaming PC for every player, friends and family can split the cost of one powerful machine.
 
-## Getting started with Duo
-### [Setup Guide](https://github.com/DuoStream/Duo/wiki/Setup-Guide)
-A step-by-step guide on how to get started with Duo.
-### [Troubleshooting](https://github.com/DuoStream/Duo/wiki/Troubleshooting)
-A list of frequently asked-about issues and how to resolve them.
-### [Known Issues](https://github.com/DuoStream/Duo/wiki/Known-Issues)
-A list of known issues that we really can't do all too much about due to technical or legal limitations.
+* **Buy the expensive parts once.** Everyone plays on the same machine.
+* **Reuse what you already own.** An old laptop, tablet, handheld or TV only has to run Moonlight.
+* **Nobody waits their turn.** Each player gets a desktop of their own, and yours stays free.
+
+*How many can play at once depends on your PC and your games.*
+
+## How it works
+
+<p align="center">
+  <img src="Files/Readme/Images/duo-how-it-works.svg" width="720" alt="How Duo works: a Duo instance opens its own Windows desktop, Sunshine streams that desktop, and Moonlight plays it on your device">
+</p>
+
+Each Duo instance is a Windows desktop with its own user account and its own Sunshine host. Pair it with a Moonlight client of your choice, and it behaves like a PC of its own.
+
+## Features
+
+| | Free | Supporter |
+| --- | :---: | :---: |
+| **Dynamic virtual display** that follows the client's resolution and refresh rate | ✅ | ✅ |
+| **Support for multiple Steam instances** | ✅ | ✅ |
+| **Microphone passthrough support** (using [moonlight-mic](https://github.com/DuoStream/moonlight-mic)) | ✅ | ✅ |
+| **Number of instances** | 1 | ∞ |
+| **Maximum refresh rate** | 30Hz | 500Hz |
+| **Resolution super-sampling support** | ❌ | ✅ |
+| **HDR support** (on Windows 11 23H2 or newer) | ❌ | ✅ |
+
+### Supporter benefits
+
+Your support goes straight back into Duo: it keeps the lights on and pays for long-term maintenance.
+
+To unlock the supporter benefits, contribute a lifetime total of $10 or more to [my Patreon campaign](https://patreon.com/blackseraph), or get the [Duo Supporter Benefits on Ko-Fi](https://ko-fi.com/s/41d9781cb3), then log in to Duo Manager with your platform of choice.
+
+## Getting Duo
+
+Download the latest release [from GitHub](https://github.com/DuoStream/Duo/releases/latest) or [from Patreon](https://www.patreon.com/posts/duo-1-pc-users-89568993).
+
+Duo requires an AMD64 build of Windows 10 21H1 or newer (Windows 11 25H2 or newer recommended).
+
+1. Run the installer and open **Duo Manager**.
+2. Click on **New** and choose a local Windows user account, preferably a dedicated one.
+3. Click on **Start** to start Duo, then start your instance.
+4. Open your instance and click on **Pair New Client** to connect your Moonlight client.
+
+Need help? See the [Setup Guide](https://github.com/DuoStream/Duo/wiki/Setup-Guide), [Troubleshooting](https://github.com/DuoStream/Duo/wiki/Troubleshooting) and [Known Issues](https://github.com/DuoStream/Duo/wiki/Known-Issues).
+
+## FAQ
+
+<details>
+<summary><b>Do I need to install Sunshine separately?</b></summary>
+
+No. Duo ships its own fork of Sunshine and runs a separate host for every instance.
+</details>
+
+<details>
+<summary><b>How do I run Steam more than once on the same PC?</b></summary>
+
+1. Turn on **Enable Process Patching** and **Isolate Steam** in Duo Manager.
+2. Log each instance into a separate Steam account.
+</details>
+
+<details>
+<summary><b>How do I enable HDR?</b></summary>
+
+1. Disable **Memory Integrity** in Windows and reboot.
+2. Turn on **Enable Kernel Patching** in Duo Manager.
+3. Make sure your Moonlight client has HDR enabled.
+</details>
+
+## Credits
+
+Duo builds on [TermWrap](https://github.com/DuoStream/TermWrap), [Sunshine](https://github.com/DuoStream/Sunshine) and [HIDMaestro](https://github.com/DuoStream/HIDMaestro).

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-labelledby="t">
+  <title id="t">How Duo works: a Duo instance opens a Windows desktop, Sunshine streams it, Moonlight plays it on your device</title>
+  <rect x="1" y="1" width="798" height="298" rx="19" fill="#171a21" stroke="#3a404c" stroke-width="2"/>
+  <g fill="#2b323e" stroke="#f58220" stroke-width="3">
+    <rect x="20" y="24" width="228" height="252" rx="14"/><rect x="286" y="24" width="228" height="252" rx="14"/><rect x="552" y="24" width="228" height="252" rx="14"/>
+  </g>
+  <g fill="none" stroke="#ffb84d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M261 138l12 12-12 12M527 138l12 12-12 12"/>
+  </g>
+  <g fill="none" stroke="#ffb84d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="92" y="50" width="84" height="56" rx="6"/><path d="M134 106v14M112 122h44"/>
+    <circle cx="400" cy="86" r="9" fill="#ffb84d"/><path d="M378 108a31 31 0 0 1 0-44M422 64a31 31 0 0 1 0 44M362 124a54 54 0 0 1 0-76M438 48a54 54 0 0 1 0 76"/>
+    <rect x="616" y="52" width="100" height="68" rx="8"/><path d="M656 71v30l26-15z" fill="#ffb84d"/>
+  </g>
+  <g font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <g font-size="28" font-weight="700" fill="#fff"><text x="134" y="174">Duo instance</text><text x="400" y="174">Sunshine</text><text x="666" y="174">Moonlight</text></g>
+    <g font-size="24" fill="#dbe1ea">
+      <text x="134" y="214">opens its own</text><text x="134" y="246">desktop</text>
+      <text x="400" y="214">streams that</text><text x="400" y="246">desktop</text>
+      <text x="666" y="214">plays it on</text><text x="666" y="246">your device</text>
+    </g>
+  </g>
+</svg>

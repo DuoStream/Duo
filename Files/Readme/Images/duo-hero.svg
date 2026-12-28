@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" role="img" aria-labelledby="t">
+  <title id="t">Duo: one Windows PC, several desktops, everyone plays at the same time</title>
+  <defs>
+    <linearGradient id="brand" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#fdb813"/><stop offset=".55" stop-color="#f58220"/><stop offset="1" stop-color="#e2401c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".12" cy=".5" r=".75">
+      <stop offset="0" stop-color="#f58220" stop-opacity=".34"/><stop offset="1" stop-color="#f58220" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="800" height="300" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="800" height="300" fill="#171a21"/>
+    <rect width="800" height="300" fill="url(#glow)"/>
+    <g fill="none" stroke="#f58220" stroke-width="3" stroke-opacity=".35">
+      <rect x="570" y="58" width="140" height="80" rx="10"/>
+      <rect x="614" y="26" width="140" height="80" rx="10"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="798" height="298" rx="19" fill="none" stroke="#3a404c" stroke-width="2"/>
+  <rect x="44" y="70" width="160" height="160" rx="32" fill="url(#brand)"/>
+  <g fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M124 196v-26c0-26-36-22-36-52v-12"/><path d="M124 170c0-26 36-22 36-52v-12"/>
+    <path d="M70 120l18-18 18 18"/><path d="M142 120l18-18 18 18"/>
+  </g>
+  <g font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif">
+    <text x="240" y="138" font-size="92" font-weight="700" fill="#fff">Duo</text>
+    <text x="242" y="190" font-size="30" font-weight="600" fill="#ffb84d">One Windows PC. Several desktops.</text>
+    <text x="242" y="230" font-size="28" fill="#e3e7ee">Everyone plays at the same time.</text>
+  </g>
+</svg>

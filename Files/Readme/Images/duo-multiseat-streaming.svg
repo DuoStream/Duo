@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="t">
+  <title id="t">One Windows PC running your own desktop plus two Duo instances, each streamed to its own device with Moonlight</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0l10 5-10 5z" fill="#ffb84d"/></marker>
+  </defs>
+  <rect x="1" y="1" width="798" height="618" rx="19" fill="#171a21" stroke="#3a404c" stroke-width="2"/>
+  <rect x="24" y="24" width="370" height="572" rx="16" fill="#20252f" stroke="#f58220" stroke-width="3"/>
+  <g font-family="'Segoe UI', system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif" fill="#fff">
+    <text x="209" y="70" font-size="30" font-weight="700" text-anchor="middle">One Windows PC</text>
+    <g>
+      <rect x="46" y="96" width="326" height="146" rx="10" fill="#2b323e"/>
+      <path d="M46 126v-20a10 10 0 0 1 10-10h306a10 10 0 0 1 10 10v20z" fill="#7d8799"/>
+      <text x="66" y="176" font-size="28" font-weight="600">Your desktop</text>
+      <text x="66" y="214" font-size="24" fill="#cdd4df">Stays usable</text>
+    </g>
+    <g>
+      <rect x="46" y="262" width="326" height="146" rx="10" fill="#2b323e"/>
+      <path d="M46 292v-20a10 10 0 0 1 10-10h306a10 10 0 0 1 10 10v20z" fill="#f58220"/>
+      <text x="66" y="342" font-size="28" font-weight="600">Duo instance 1</text>
+      <text x="66" y="380" font-size="24" fill="#cdd4df">Its own desktop</text>
+    </g>
+    <g>
+      <rect x="46" y="428" width="326" height="146" rx="10" fill="#2b323e"/>
+      <path d="M46 458v-20a10 10 0 0 1 10-10h306a10 10 0 0 1 10 10v20z" fill="#fdb813"/>
+      <text x="66" y="508" font-size="28" font-weight="600">Duo instance 2</text>
+      <text x="66" y="546" font-size="24" fill="#cdd4df">Its own desktop</text>
+    </g>
+    <g fill="none" stroke-width="5">
+      <path d="M398 169H556" stroke="#7d8799"/>
+      <path d="M398 335H552" stroke="#ffb84d" stroke-dasharray="12 9" marker-end="url(#a)"/>
+      <path d="M398 501H552" stroke="#ffb84d" stroke-dasharray="12 9" marker-end="url(#a)"/>
+    </g>
+    <g font-size="24" fill="#ffb84d" text-anchor="middle">
+      <text x="476" y="318">Moonlight</text><text x="476" y="484">Moonlight</text>
+    </g>
+    <g font-size="26" font-weight="600" text-anchor="middle">
+      <text x="674" y="238">Your monitor</text><text x="674" y="404">Handheld</text><text x="674" y="574">Living-room TV</text>
+    </g>
+  </g>
+  <g fill="#2b323e" stroke="#e3e7ee" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="610" y="106" width="128" height="78" rx="7"/><path d="M674 184v18M644 204h60"/>
+    <rect x="582" y="288" width="184" height="82" rx="30"/><rect x="624" y="300" width="100" height="58" rx="4" fill="#f58220" stroke-width="4"/>
+    <circle cx="603" cy="318" r="6" fill="#e3e7ee" stroke="none"/><circle cx="745" cy="318" r="6" fill="#e3e7ee" stroke="none"/>
+    <circle cx="745" cy="341" r="6" fill="#e3e7ee" stroke="none"/><path d="M603 335v12M597 341h12" stroke-width="4"/>
+    <rect x="588" y="436" width="172" height="84" rx="6" fill="#fdb813"/><path d="M622 523l-8 10M726 523l8 10"/>
+  </g>
+</svg>
